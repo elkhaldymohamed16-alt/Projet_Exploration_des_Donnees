@@ -1,0 +1,14 @@
+*
+!*/
+!.gitignore
+!README.md
+!01_Exploration_et_Nettoyage.ipynb
+!02_Pipelines_et_Feature_Engineering.ipynb
+!03_Modelisation_et_Visualisations.ipynb
+!04_Inspection_et_Interpretation.ipynb
+!05_Rapport_Final.ipynb
+!Projet_Complet_Fusionne.ipynb
+!Rendu_Projet_DataMining_Amine/
+!Rendu_Projet_DataMining_Amine/*.html
+!Rendu_Projet_DataMining_Amine/*.pdf
+!Rendu_Projet_DataMining_Amine/*.ipynb
